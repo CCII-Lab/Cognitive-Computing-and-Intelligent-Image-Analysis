@@ -1,0 +1,7 @@
+# Local Codex skills and editor settings
+.agents/
+.vscode/
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
